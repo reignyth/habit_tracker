@@ -18,7 +18,7 @@ The `Habit` and `HabitManager` classes contain the object-oriented part of the p
 ## Project Structure
 
 ```text
-habit_tracker/
+oofpp_habits_project/
 ├── analytics.py
 ├── cli.py
 ├── fixtures.py
